@@ -1,0 +1,174 @@
+/* استدعاء الخط العربي Tajawal */
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap');
+
+/* إعدادات عامة للجسم والنص */
+body {
+  background-color: #f8f9fa;
+  /* خلفية فاتحة */
+  font-family: "Tajawal", sans-serif;
+  direction: rtl;
+  text-align: right;
+  color: #212529;
+}
+
+/* البطاقات (Cards) الأساسية */
+.card {
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+}
+
+.card-header {
+  font-weight: bold;
+  font-size: 1.2rem;
+  padding: 0.75rem 1rem;
+}
+
+/* بطاقات ناعمة للإحصائيات */
+.card-soft {
+  border: none;
+  border-radius: 1rem;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-soft:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.12);
+}
+
+/* الجداول (Tables) */
+.table th,
+.table td {
+  vertical-align: middle;
+  text-align: center;
+  font-size: 0.95rem;
+  color: #495057;
+}
+
+.table-dark th {
+  background-color: #212529 !important;
+  color: #fff !important;
+}
+
+/* تأثير hover للصفوف */
+.table-hover tbody tr:hover {
+  background-color: rgba(111, 66, 193, 0.1);
+}
+
+/* الأزرار (Buttons) */
+.btn {
+  border-radius: 10px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.btn i {
+  font-size: 1rem;
+  margin-left: 4px;
+}
+
+/* أزرار المشروع الرئيسية */
+.btn-primary {
+  background-color: #0d6efd;
+  border: none;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background-color: #0b5ed7;
+}
+
+.btn-warning {
+  background-color: #ffc107;
+  border: none;
+  color: #212529;
+}
+
+.btn-warning:hover {
+  background-color: #e0a800;
+}
+
+.btn-danger {
+  background-color: #dc3545;
+  border: none;
+  color: #fff;
+}
+
+.btn-danger:hover {
+  background-color: #bb2d3b;
+}
+
+.btn-success {
+  background-color: #198754;
+  border: none;
+  color: #fff;
+}
+
+.btn-success:hover {
+  background-color: #157347;
+}
+
+/* زر تدرجي للمشروع */
+.btn-gradient {
+  background: linear-gradient(90deg, #0d6efd, #6f42c1);
+  /* أزرق → بنفسجي */
+  color: #fff;
+  border: none;
+}
+
+.btn-gradient:hover {
+  opacity: 0.9;
+}
+
+/* تدرجات العناوين والبطاقات */
+.header-gradient {
+  background: linear-gradient(135deg, #0d6efd, #6f42c1);
+  /* أزرق → بنفسجي */
+  color: #fff;
+  font-weight: bold;
+  border-radius: 0.75rem 0.75rem 0 0;
+  padding: 0.75rem 1rem;
+}
+
+.header-gradient-alt {
+  background: linear-gradient(135deg, #6f42c1, #0d6efd);
+  /* بنفسجي → أزرق */
+  color: #fff;
+  font-weight: bold;
+  border-radius: 0.75rem 0.75rem 0 0;
+  padding: 0.75rem 1rem;
+}
+
+/* بطاقات إحصائيات خاصة */
+.stat-card {
+  min-width: 140px;
+  font-weight: bold;
+  border-radius: 1rem;
+  padding: 1rem;
+}
+
+/* Sidebar (القائمة الجانبية) */
+.sidebar .nav-link.active {
+  background: linear-gradient(135deg, #0d6efd, #6f42c1);
+  /* أزرق → بنفسجي */
+  color: #fff !important;
+  font-weight: bold;
+}
+
+.sidebar .nav-link:hover {
+  background: rgba(111, 66, 193, 0.1);
+  color: #0d6efd;
+}
+
+/* التنبيهات (Alerts) */
+.alert {
+  border-radius: 12px;
+  font-size: 0.95rem;
+  padding: 12px 16px;
+  margin-bottom: 20px;
+}
+
